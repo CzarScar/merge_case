@@ -1,0 +1,22 @@
+.github/workflows/hello-world.yml
+  s_c46080ad2086f1::t_b99b08c75438bd 8
+README.md
+  s_c46080ad2086f1::t_b99b08c75438bd 5
+  s_c46080ad2086f1::t_55afaee8a44e6f 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f10532c1d6f88087c674573c92782fce8b9b5bac",
+  "prompts": {},
+  "sessions": {
+    "s_c46080ad2086f1": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "fe5f8d12-e383-490b-82a7-8a2b591abb3b",
+        "model": "unknown"
+      },
+      "human_author": "CzarScar <czarscar@163.com>"
+    }
+  }
+}
