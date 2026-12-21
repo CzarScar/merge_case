@@ -1,0 +1,19 @@
+.github/workflows/pr-check.yml
+  s_8813c5661577c9::t_1077a831c604ea 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "810ebc5ccbbb672360c4e16588308e7cc35c4990",
+  "prompts": {},
+  "sessions": {
+    "s_8813c5661577c9": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "c77dc2a8-bcc5-44d9-8f56-a88a9e3863ac",
+        "model": "unknown"
+      },
+      "human_author": "CzarScar <czarscar@163.com>"
+    }
+  }
+}
