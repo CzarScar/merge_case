@@ -1,0 +1,23 @@
+.github/scripts/check-syntax.py
+  s_9e3cf181e40d21::t_4de29ae8acfc7b 1-2,4-22,26-39,48-49,51-87,93-105
+  s_9e3cf181e40d21::t_92041fccd87fff 3,23-25,40-47,88-92
+  s_9e3cf181e40d21::t_73144ad14955c9 50
+.github/workflows/hello-world.yml
+  s_9e3cf181e40d21::t_4de29ae8acfc7b 14-15,17-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b4d7e6726c4a9917808249550e1d67c61643fe00",
+  "prompts": {},
+  "sessions": {
+    "s_9e3cf181e40d21": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "18313fbb-b402-403b-8d72-b5cbd47c2964",
+        "model": "unknown"
+      },
+      "human_author": "CzarScar <czarscar@163.com>"
+    }
+  }
+}
