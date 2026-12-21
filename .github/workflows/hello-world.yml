@@ -11,6 +11,28 @@ on:
 jobs:
   hello-world:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - name: Say hello
-        run: echo "Hello, world!"
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Prettier
+        run: npm install --global prettier@3.6.2
+
+      - name: Check repository syntax
+        run: python3 .github/scripts/check-syntax.py
+
+      - name: Upload syntax check report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: syntax-check-report
+          path: syntax-check-report.md
+          if-no-files-found: error
+          retention-days: 14
