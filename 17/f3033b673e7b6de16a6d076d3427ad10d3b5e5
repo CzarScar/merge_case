@@ -1,0 +1,19 @@
+README.md
+  s_c9714e30e63f93::t_0a22731df60f38 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "17f3033b673e7b6de16a6d076d3427ad10d3b5e5",
+  "prompts": {},
+  "sessions": {
+    "s_c9714e30e63f93": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "85b3f896-5a7d-4dd3-adce-0dad96f3a855",
+        "model": "unknown"
+      },
+      "human_author": "CzarScar <czarscar@163.com>"
+    }
+  }
+}
